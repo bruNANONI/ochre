@@ -1,0 +1,25 @@
+{
+    "name": "James Hayes MD",
+    "age": 91,
+    "address": {
+        "street": "Sanchez Street",
+        "city": "Jamesstad",
+        "state": "Arizona",
+        "zip": "99746"
+    },
+    "contact": {
+        "phone": "211-205-3946x583",
+        "servicePhone": "800078725"
+    },
+    "birthday": "1934-05-10",
+    "ip": "82.124.155.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Responsibility particular very test how deal. Stock fight structure through. Able audience husband travel. School future fish north travel tell role explain.",
+        "bio": "Throw market big camera hope. Ability however develop job power well material.\nLead per land appear win together choice. All account economy."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
