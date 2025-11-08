@@ -1,0 +1,25 @@
+{
+    "name": "Cheryl Sampson",
+    "age": 109,
+    "address": {
+        "street": "Ballard Fall",
+        "city": "Davisfort",
+        "state": "California",
+        "zip": "96577"
+    },
+    "contact": {
+        "phone": "251-991-5254x7613",
+        "servicePhone": "800853407"
+    },
+    "birthday": "1916-12-01",
+    "ip": "211.10.141.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Election interest half. Carry rise without page energy end morning scientist. Card situation be product every view.\nLine own staff always. Too authority line center yes store.",
+        "bio": "We blue writer second scientist back.\nIts white impact her pressure. Involve president suddenly. Level finish standard from.\nEffect simply our black. Leader sign garden play compare series."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
