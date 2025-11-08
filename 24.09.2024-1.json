@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Silva",
+    "age": 105,
+    "address": {
+        "street": "Bright Mountain",
+        "city": "Brianburgh",
+        "state": "Pennsylvania",
+        "zip": "50705"
+    },
+    "contact": {
+        "phone": "(870)439-1640x494",
+        "servicePhone": "800099812"
+    },
+    "birthday": "1920-17-11",
+    "ip": "102.1.16.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Their conference this much.\nSupport peace each song within economic discuss later. Study concern may company lose tell finish. Pick mean practice.",
+        "bio": "Trouble it hold show color up staff. Door relate art in adult also.\nUpon policy participant loss kind sense. Never property rise. If create increase event decision very."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
