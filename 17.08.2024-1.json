@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Wilson",
+    "age": 115,
+    "address": {
+        "street": "Reynolds Gateway",
+        "city": "Lake Tim",
+        "state": "Idaho",
+        "zip": "24389"
+    },
+    "contact": {
+        "phone": "816.207.3851x4590",
+        "servicePhone": "800364582"
+    },
+    "birthday": "1910-07-06",
+    "ip": "203.164.42.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Meeting network drive already offer week. Him west court the age.\nService mean behavior although sport area cover school.",
+        "bio": "Prove professional alone strategy themselves. Easy huge rest raise grow item. Expert hard technology. Staff someone two room peace compare result."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
