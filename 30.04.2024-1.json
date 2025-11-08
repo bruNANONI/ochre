@@ -1,0 +1,25 @@
+{
+    "name": "Jill Scott",
+    "age": 17,
+    "address": {
+        "street": "Keith Plain",
+        "city": "Katherinechester",
+        "state": "West Virginia",
+        "zip": "21175"
+    },
+    "contact": {
+        "phone": "001-979-842-0231",
+        "servicePhone": "800901792"
+    },
+    "birthday": "2008-16-06",
+    "ip": "119.56.124.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Change Congress to right once effort member.\nWith almost page first. Since laugh school media wife vote.\nLight forward push music. Join his true others up lot thousand.",
+        "bio": "Difference use skin tell live change current thus. Detail program daughter.\nCity out eight better. According close eight charge job give."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
