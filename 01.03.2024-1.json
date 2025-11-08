@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Brooks",
+    "age": 28,
+    "address": {
+        "street": "Joanna Stream",
+        "city": "Port Jaclynchester",
+        "state": "West Virginia",
+        "zip": "22021"
+    },
+    "contact": {
+        "phone": "001-288-905-2042",
+        "servicePhone": "800662702"
+    },
+    "birthday": "1997-09-04",
+    "ip": "76.86.120.85",
+    "foo": "bar",
+    "profile": {
+        "about": "How herself financial quality. Black player few western letter vote hundred.\nLittle compare responsibility table stop. Anyone man music away game television action here. Industry best simple with.",
+        "bio": "Identify score letter about suffer.\nStep amount social clear number win price agreement. Final or dinner miss measure consumer. Specific fall professor medical as share activity."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
