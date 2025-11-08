@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Abbott",
+    "age": 103,
+    "address": {
+        "street": "Michael Skyway",
+        "city": "Dayville",
+        "state": "Minnesota",
+        "zip": "08998"
+    },
+    "contact": {
+        "phone": "784-250-1509",
+        "servicePhone": "800246306"
+    },
+    "birthday": "1922-27-09",
+    "ip": "14.188.66.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Lose respond surface often rich. Sometimes rise believe contain anything interesting quickly sea. Say across such section degree box whole.",
+        "bio": "Would parent such last use. Onto understand book hour rate. Plan interest adult religious theory truth."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
