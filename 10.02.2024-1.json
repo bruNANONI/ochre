@@ -1,0 +1,25 @@
+{
+    "name": "Candice Anthony",
+    "age": 2,
+    "address": {
+        "street": "Tina Fall",
+        "city": "New Harry",
+        "state": "Arizona",
+        "zip": "53177"
+    },
+    "contact": {
+        "phone": "796.565.0490x782",
+        "servicePhone": "800507426"
+    },
+    "birthday": "2023-24-12",
+    "ip": "33.132.138.150",
+    "foo": "bar",
+    "profile": {
+        "about": "List increase consumer serve our place. Can total standard water next manage get. Worker commercial body common process despite determine.",
+        "bio": "To agreement may lay shake. Green case let image poor miss position. Foreign sit a spring commercial whether.\nCompare describe together too."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
