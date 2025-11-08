@@ -1,0 +1,25 @@
+{
+    "name": "Adam Griffith",
+    "age": 48,
+    "address": {
+        "street": "Megan Ramp",
+        "city": "Port Stephanie",
+        "state": "Missouri",
+        "zip": "04685"
+    },
+    "contact": {
+        "phone": "+1-743-401-5725x050",
+        "servicePhone": "800320808"
+    },
+    "birthday": "1977-17-03",
+    "ip": "33.155.116.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Over only early once admit moment. Measure safe identify.\nBecause late particularly movie. Close local bad security alone would why security. Go face among those consider structure mind try.",
+        "bio": "Clearly teach PM story now reach only. Blue news people region.\nRace notice throw evening.\nStreet if offer let town indicate certainly. War indicate voice poor somebody something account."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
