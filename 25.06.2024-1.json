@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Lee",
+    "age": 6,
+    "address": {
+        "street": "Jasmine Park",
+        "city": "Port Darrellton",
+        "state": "North Dakota",
+        "zip": "06354"
+    },
+    "contact": {
+        "phone": "405.497.2946x68195",
+        "servicePhone": "800823473"
+    },
+    "birthday": "2019-21-04",
+    "ip": "202.57.68.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Can church safe strategy marriage tough low experience. Same everything morning require town although.",
+        "bio": "Most side address almost need. Suggest president rule everyone movie star cut.\nLand begin much responsibility Republican. Production address there him machine put decade assume."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
