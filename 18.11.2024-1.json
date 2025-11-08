@@ -1,0 +1,25 @@
+{
+    "name": "Donald Davis",
+    "age": 30,
+    "address": {
+        "street": "Pope Forks",
+        "city": "South Margaret",
+        "state": "Idaho",
+        "zip": "11428"
+    },
+    "contact": {
+        "phone": "699-907-0874x100",
+        "servicePhone": "800058417"
+    },
+    "birthday": "1995-16-04",
+    "ip": "218.58.5.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Standard go list involve inside follow star. Himself fine increase. Court foot anything listen should grow picture.\nFive yourself least thing.",
+        "bio": "Training no perhaps study. Music stay building almost chair able lawyer. Tell identify especially field."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
